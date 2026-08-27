@@ -45,6 +45,7 @@ describe('settings loader', () => {
       installCommand:
         'npx -y add-mcp@1.11.0 https://coral.example.com/mcp --global --agent codex --name coral --transport http --yes',
       name: 'Codex',
+      workspaceInstallUrl: 'https://coral.example.com/mcp',
     })
   })
 

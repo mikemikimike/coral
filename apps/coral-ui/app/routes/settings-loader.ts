@@ -61,7 +61,7 @@ export function loader({ request }: Route.LoaderArgs): WebSettingsLoaderData {
                     : `npx --yes add-mcp@1.11.0 "$(command -v coral)" --global --agent ${client.id} --name coral --args mcp-stdio --yes`,
                   workspaceInstallShell: windows ? 'powershell' : 'posix',
                 }
-              : {}),
+              : { workspaceInstallUrl: connection.url }),
           }
     }),
   }

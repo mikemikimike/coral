@@ -69,9 +69,7 @@ export function Settings({
       <KeyboardShortcut handler={onSearchShortcut} shortcut="$mod+f" />
 
       {loaderData.runtime === 'web' && loaderData.usesRemoteMcp ? (
-        <Banner>
-          Remote MCP connections use the default workspace configured by the Coral endpoint.
-        </Banner>
+        <Banner>Select a workspace to scope the remote Coral MCP connection.</Banner>
       ) : null}
 
       <Banner>
